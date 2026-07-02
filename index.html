@@ -7,12 +7,10 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <div class="msg-container hide">
         <p id="msg">Winner</p>
         <button id="msg-new-btn">Play Again</button>
     </div>
-
     <div id="battle-intro" class="hide">
         <h1 id="battle-text">
             <span class="sub-text">It's a battle between</span><br><br>
@@ -23,10 +21,8 @@
             </div>
         </h1>
     </div>
-
     <main>
         <h1>Cross & Clash</h1>
-        
         <div id="setup-container">
             <h2>MATCH SETUP</h2>
             <div class="input-group">
@@ -47,32 +43,29 @@
             </div>
             <button id="start-btn">FIGHT!</button>
         </div>
-
         <div id="game-wrapper" class="hide">
             <div class="score-panel">
                 <div class="player-label" id="label-O">Player O</div>
                 <div class="score-value" id="score-O">0</div>
                 <div class="turn-indicator" id="turn-O">YOUR TURN!</div>
             </div>
-
             <div class="container">
-                <div class="game" id="game-board">
-                    </div>
+                <div class="game" id="game-board"></div>
             </div>
-
             <div class="score-panel">
                 <div class="player-label" id="label-X">Player X</div>
                 <div class="score-value" id="score-X">0</div>
                 <div class="turn-indicator" id="turn-X">YOUR TURN!</div>
             </div>
         </div>
-        
         <div id="controls" class="hide">
             <button id="reset-btn">Reset Game</button>
             <button id="new-game-btn">New Game</button>
         </div>
+        <footer class="designer-credit">
+            <p>Designed & Created by <strong>Ashish Kumar</strong>, NIT Agartala</p>
+        </footer>
     </main>
-
     <script src="app.js"></script>
 </body>
 </html>
