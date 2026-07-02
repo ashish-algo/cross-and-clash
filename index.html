@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cross & Clash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="msg-container hide">
+        <p id="msg">Winner</p>
+        <button id="msg-new-btn">Play Again</button>
+    </div>
+
+    <div id="battle-intro" class="hide">
+        <h1 id="battle-text">
+            <span class="sub-text">It's a battle between</span><br><br>
+            <div class="fighter-row">
+                <span id="vs-p1" class="fighter-text">Player 1</span> 
+                <span class="vs-word"> VS </span> 
+                <span id="vs-p2" class="fighter-text">Player 2</span>
+            </div>
+        </h1>
+    </div>
+
+    <main>
+        <h1>Cross & Clash</h1>
+        
+        <div id="setup-container">
+            <h2>MATCH SETUP</h2>
+            <div class="input-group">
+                <label for="player1-name">Player O Name:</label>
+                <input type="text" id="player1-name" placeholder="Player 1" maxlength="10">
+            </div>
+            <div class="input-group">
+                <label for="player2-name">Player X Name:</label>
+                <input type="text" id="player2-name" placeholder="Player 2" maxlength="10">
+            </div>
+            <div class="input-group">
+                <label>Grid Size (n x n):</label>
+                <div class="grid-control">
+                    <button type="button" id="btn-minus" class="ctrl-btn">-</button>
+                    <input type="text" id="grid-size" value="6" readonly>
+                    <button type="button" id="btn-plus" class="ctrl-btn">+</button>
+                </div>
+            </div>
+            <button id="start-btn">FIGHT!</button>
+        </div>
+
+        <div id="game-wrapper" class="hide">
+            <div class="score-panel">
+                <div class="player-label" id="label-O">Player O</div>
+                <div class="score-value" id="score-O">0</div>
+                <div class="turn-indicator" id="turn-O">YOUR TURN!</div>
+            </div>
+
+            <div class="container">
+                <div class="game" id="game-board">
+                    </div>
+            </div>
+
+            <div class="score-panel">
+                <div class="player-label" id="label-X">Player X</div>
+                <div class="score-value" id="score-X">0</div>
+                <div class="turn-indicator" id="turn-X">YOUR TURN!</div>
+            </div>
+        </div>
+        
+        <div id="controls" class="hide">
+            <button id="reset-btn">Reset Game</button>
+            <button id="new-game-btn">New Game</button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
